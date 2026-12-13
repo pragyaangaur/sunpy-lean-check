@@ -201,7 +201,7 @@ The first command clones sunpy at the pinned commit into `vendor/sunpy` and inst
 
 ## Prior work
 
-The method follows [python-formalization](https://github.com/Broyojo/python-formalization), which models CPython in Lean and tests the model against the real interpreter, and [julia-in-lean](https://github.com/MilesCranmer/julia-in-lean), which does the same for Julia. It was then applied to [NumPy Lean Check](https://github.com/pragyaangaur/NumPy-Lean-Check) and [EinsteinPy Lean Check](https://github.com/pragyaangaur/EinsteinPy-Lean-Check).
+The method follows [python-formalization](https://github.com/Broyojo/python-formalization), which models CPython in Lean and tests the model against the real interpreter, and [julia-in-lean](https://github.com/MilesCranmer/julia-in-lean), which does the same for Julia. It was then applied to [NumPy Lean Check](https://github.com/pragyaangaur/numpy-lean-check) and [EinsteinPy Lean Check](https://github.com/pragyaangaur/einsteinpy-lean-check).
 
 None of these bugs has been reported to sunpy from this project. Anyone who wants to report one should read sunpy's contributing guidelines first and write the report in their own words.
 
